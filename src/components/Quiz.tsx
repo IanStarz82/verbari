@@ -67,7 +67,7 @@ export function Quiz({ verbs }: QuizProps) {
 
       <div className="mb-8 md:mb-12 mt-12 sm:mt-0">
         <h2 className="text-5xl sm:text-6xl md:text-7xl font-serif tracking-tighter mb-2 md:mb-4 text-[#2D2926] leading-tight break-words">{currentVerb.ukr}</h2>
-        <p className="text-xl md:text-2xl italic opacity-60 text-[#2D2926] font-serif break-words">({currentVerb.infinitive})</p>
+        <p className="text-2xl md:text-3xl italic opacity-60 text-[#2D2926] font-sans break-words">({currentVerb.infinitive})</p>
       </div>
 
       <form onSubmit={handleSubmit} className="flex-1 flex flex-col pt-4 md:pt-8 min-h-[200px]">
@@ -85,7 +85,7 @@ export function Quiz({ verbs }: QuizProps) {
             autoCorrect="off"
             autoCapitalize="none"
             spellCheck="false"
-            className={`w-full bg-transparent border-0 border-b-2 py-2 md:py-3 text-3xl md:text-5xl font-serif focus:ring-0 transition-colors rounded-none ${
+            className={`w-full bg-transparent border-0 border-b-2 py-2 md:py-3 text-4xl md:text-6xl font-sans focus:ring-0 transition-colors rounded-none ${
               feedback === 'correct' 
                 ? 'border-green-800 text-green-900'
                 : feedback === 'incorrect'
@@ -100,7 +100,7 @@ export function Quiz({ verbs }: QuizProps) {
           {feedback === 'incorrect' && (
             <div className="pt-2 animate-in fade-in">
               <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-[#E63946] block mb-1">Incorrecte</span>
-              <span className="text-base md:text-lg font-serif italic opacity-80 break-words">La resposta correcta és: {getCorrectAnswer()}</span>
+              <span className="text-xl md:text-2xl font-sans italic opacity-80 break-words">La resposta correcta és: {getCorrectAnswer()}</span>
             </div>
           )}
 

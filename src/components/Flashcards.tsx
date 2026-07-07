@@ -56,11 +56,11 @@ export function Flashcards({ verbs }: FlashcardsProps) {
           {/* Back (Catalan) */}
           <div className="absolute w-full h-full backface-hidden bg-[#2D2926] text-[#FDFCF7] flex flex-col items-center justify-center p-6 md:p-12 text-center rotate-y-180">
             <span className="text-[10px] uppercase tracking-[0.2em] font-bold opacity-60 mb-4 md:mb-8 border-b-2 border-[#E63946] pb-1">Català</span>
-            <h2 className="text-4xl sm:text-5xl md:text-7xl font-serif mb-6 md:mb-8 text-[#FDFCF7] w-full px-2 leading-tight break-words">{currentVerb.infinitive}</h2>
+            <h2 className="text-5xl sm:text-6xl md:text-8xl font-sans mb-6 md:mb-8 text-[#FDFCF7] w-full px-2 leading-tight break-words">{currentVerb.infinitive}</h2>
             
             <div className="opacity-80 flex flex-col sm:flex-row items-center gap-2 sm:gap-0">
               <span className="text-[10px] uppercase tracking-[0.2em] font-bold opacity-50 sm:mr-4">JO</span>
-              <span className="font-serif italic text-xl md:text-2xl">{currentVerb.jo}</span>
+              <span className="font-sans italic text-2xl md:text-3xl">{currentVerb.jo}</span>
             </div>
           </div>
 
